@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Escuela y PEI | I.E. Ciudad de Tunja</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="barra-superior">
+        <div class="contenedor barra-superior-contenido">
+            <div class="contacto-rapido">
+                <span><i class="fa-solid fa-location-dot"></i> Barrio María Auxiliadora, Camino del Medio 39-266 | Cartagena</span>
+                <span><i class="fa-solid fa-envelope"></i> contacto@ieciudaddetunja.edu.co</span>
+            </div>
+            <div class="enlaces-rapidos">
+                <a href="admisiones.html#calendario"><i class="fa-regular fa-calendar"></i> Calendario</a>
+                <a href="admisiones.html"><i class="fa-solid fa-user-plus"></i> Admisiones 2027</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="encabezado">
+        <div class="contenedor barra-navegacion">
+            <a href="index.html" class="marca">
+                <div class="logo-escudo">
+                    <img src="img/escudo.jpeg" alt="Escudo I.E. Ciudad de Tunja">
+                </div>
+                <div class="marca-textos">
+                    <span class="logo-titulo">I.E. CIUDAD DE TUNJA</span>
+                    <span class="logo-subtitulo">Cartagena de Indias | DANE: 113001012788</span>
+                </div>
+            </a>
+
+            <button class="boton-movil" id="btn-menu" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <nav class="menu" id="menu-principal">
+                <ul class="lista-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="tiene-submenu">
+                        <a href="nuestra-escuela.html" class="activo">Nuestra Escuela <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#horizonte" data-tab-link="panel-horizonte">Misión, Visión y Lema</a></li>
+                            <li><a href="#modelo" data-tab-link="panel-modelo">Modelo Pedagógico (MPIEE)</a></li>
+                            <li><a href="#historia" data-tab-link="panel-historia">Reseña Histórica (Desde 1942)</a></li>
+                            <li><a href="#sedes" data-tab-link="panel-sedes">Nuestras Sedes y Planta</a></li>
+                            <li><a href="#gobierno" data-tab-link="panel-gobierno">Gobierno Escolar y Carta Orgánica</a></li>
+                        </ul>
+                    </li>
+                    <li class="tiene-submenu">
+                        <a href="oferta-academica.html">Oferta Académica <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="oferta-academica.html#preescolar">Transición / Preescolar</a></li>
+                            <li><a href="oferta-academica.html#primaria">Básica Primaria</a></li>
+                            <li><a href="oferta-academica.html#secundaria">Básica Secundaria y Media</a></li>
+                            <li><a href="oferta-academica.html#nocturna">Educación de Adultos (CLEI)</a></li>
+                            <li><a href="oferta-academica.html#siee">Sistema de Evaluación (SIEE)</a></li>
+                        </ul>
+                    </li>
+                    <li class="tiene-submenu">
+                        <a href="comunidad.html">Comunidad <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="comunidad.html#proyectos">Proyectos Transversales</a></li>
+                            <li><a href="comunidad.html#bienestar">Bienestar, PAE y Psicorientación</a></li>
+                            <li><a href="comunidad.html#padres">Escuela y Consejo de Padres</a></li>
+                            <li><a href="comunidad.html#convivencia">Ruta de Convivencia (Ley 1620)</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="admisiones.html">Admisiones</a></li>
+                    <li>
+                        <a href="https://classroom.google.com" target="_blank" rel="noopener" class="boton-plataforma">
+                            <i class="fa-solid fa-laptop-code"></i> Aula Virtual
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner-interno">
+        <div class="contenedor">
+            <div class="ruta-miga">
+                <a href="index.html">Inicio</a> <i class="fa-solid fa-chevron-right"></i> <span>Nuestra Escuela (PEI)</span>
+            </div>
+            <h1>Proyecto Educativo Institucional</h1>
+            <p>Carta de navegación pedagógica, administrativa y comunitaria de la Institución Educativa Ciudad de Tunja.</p>
+        </div>
+    </section>
+
+    <main class="seccion-clara">
+        <div class="contenedor">
+            <!-- Botones de Pestañas Interactivas -->
+            <div class="barra-pestanas" id="horizonte">
+                <button class="btn-pestana activo" data-objetivo="panel-horizonte">
+                    <i class="fa-solid fa-compass"></i> Horizonte y Lema
+                </button>
+                <button class="btn-pestana" data-objetivo="panel-modelo">
+                    <i class="fa-solid fa-brain"></i> Modelo Pedagógico
+                </button>
+                <button class="btn-pestana" data-objetivo="panel-historia">
+                    <i class="fa-solid fa-landmark"></i> Reseña Histórica
+                </button>
+                <button class="btn-pestana" data-objetivo="panel-sedes">
+                    <i class="fa-solid fa-school"></i> Identificación y Sedes
+                </button>
+                <button class="btn-pestana" data-objetivo="panel-gobierno">
+                    <i class="fa-solid fa-sitemap"></i> Gobierno Escolar
+                </button>
+            </div>
+
+            <!-- PANEL 1: HORIZONTE INSTITUCIONAL, LEMA, PRINCIPIOS Y VALORES -->
+            <div class="panel-pei activo" id="panel-horizonte">
+                <div class="grid-dos-columnas">
+                    <article class="tarjeta-pei borde-azul">
+                        <div class="icono-pei"><i class="fa-solid fa-bullseye"></i></div>
+                        <h2>Misión</h2>
+                        <p>
+                            La Institución Educativa Ciudad de Tunja ofrece un servicio educativo de calidad, centrado en la 
+                            formación integral del ser humano desde las dimensiones cognitiva, socioemocional, ética y ciudadana. 
+                            Promueve el liderazgo, la inclusión, la participación democrática y el compromiso social, mediante 
+                            procesos pedagógicos que integran el saber, el sentir y el hacer, en coherencia con el Modelo 
+                            Pedagógico Integrador con Enfoque Emergente. Su propósito es contribuir a la construcción de una 
+                            comunidad educativa reflexiva, solidaria y transformadora, capaz de generar impacto positivo en su 
+                            entorno local y regional.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta-pei borde-dorado">
+                        <div class="icono-pei"><i class="fa-solid fa-eye"></i></div>
+                        <h2>Visión (Proyección 2028)</h2>
+                        <p>
+                            Para el año 2028, la Institución Educativa Ciudad de Tunja se proyecta como una institución líder en 
+                            innovación pedagógica y formación integral, reconocida por su compromiso con la excelencia académica, 
+                            la equidad, la convivencia pacífica y la sostenibilidad social. Será referente en la implementación de 
+                            prácticas educativas inclusivas, colaborativas y humanistas, que potencien el desarrollo de competencias 
+                            cognitivas, emocionales y tecnológicas, preparando a sus estudiantes para afrontar con responsabilidad, 
+                            creatividad y sentido ético los desafíos del siglo XXI.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Lema Oficial del PEI -->
+                <div class="encabezado-seccion" style="margin-top: 3rem;">
+                    <span class="subtitulo-seccion">Identidad Institucional</span>
+                    <h2>Lema: Ciencia, Fraternidad y Saber</h2>
+                </div>
+                <div class="grid-tres-columnas">
+                    <div class="tarjeta-pilar">
+                        <div class="icono-pilar"><i class="fa-solid fa-flask"></i></div>
+                        <h3>Ciencia</h3>
+                        <p>Es el conjunto de conocimientos sistemáticamente ordenados que dentro de su proceso permiten alcanzar nuevas verdades e interpretarlas de un modo acertado.</p>
+                    </div>
+                    <div class="tarjeta-pilar">
+                        <div class="icono-pilar"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h3>Fraternidad</h3>
+                        <p>Es convivir pacíficamente fomentando el respeto de las diferencias y el cultivo de la hermandad, aceptando al otro, ayudándole a superar y luchar por conseguir el bien.</p>
+                    </div>
+                    <div class="tarjeta-pilar">
+                        <div class="icono-pilar"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>Saber</h3>
+                        <p>Aprovechar la ciencia para asumir cambios sociales y tecnológicos de una forma equilibrada, respetando la dignidad humana.</p>
+                    </div>
+                </div>
+
+                <!-- Principios y Valores -->
+                <div class="grid-dos-columnas" style="margin-top: 2.5rem;">
+                    <article class="tarjeta-pei borde-azul">
+                        <h3><i class="fa-solid fa-shield-heart"></i> Principios Institucionales</h3>
+                        <ul class="lista-gobierno">
+                            <li><strong>Integralidad:</strong> Desarrollo armónico de las dimensiones cognitiva, emocional, social, ética, espiritual y corporal.</li>
+                            <li><strong>Inclusión y Equidad:</strong> Igualdad de oportunidades y valoración de la diversidad sin distinción de género, etnia, credo o condición.</li>
+                            <li><strong>Amor, Respeto y Humanización:</strong> Empatía, dignidad humana y ambiente de confianza para la convivencia pacífica.</li>
+                            <li><strong>Autonomía y Participación:</strong> Pensamiento crítico, autorregulación y democracia participativa de todos los estamentos.</li>
+                            <li><strong>Innovación y Responsabilidad Social:</strong> Aprendizaje permanente y corresponsabilidad entre escuela, familia y comunidad.</li>
+                        </ul>
+                    </article>
+
+                    <article class="tarjeta-pei borde-dorado">
+                        <h3><i class="fa-solid fa-star"></i> Valores Institucionales</h3>
+                        <div class="etiquetas-valores">
+                            <span class="chip-valor">Respeto</span>
+                            <span class="chip-valor">Honestidad</span>
+                            <span class="chip-valor">Compromiso</span>
+                            <span class="chip-valor">Empatía</span>
+                            <span class="chip-valor">Tolerancia</span>
+                            <span class="chip-valor">Cooperación</span>
+                            <span class="chip-valor">Justicia</span>
+                            <span class="chip-valor">Liderazgo</span>
+                        </div>
+                        <p style="margin-top: 1.2rem;">
+                            <strong>Filosofía Institucional:</strong> Fundamentada en una visión <em>antropológica</em> (sujeto libre, crítico y con derechos), <em>religiosa</em> (respeto por la dimensión espiritual), de <em>formación integral</em> y de <em>convivencia ciudadana</em>.
+                        </p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- PANEL 2: MODELO PEDAGÓGICO INTEGRADOR CON ENFOQUE EMERGENTE -->
+            <div class="panel-pei" id="panel-modelo">
+                <article class="tarjeta-pei borde-azul">
+                    <span class="badge-nivel">Componente Pedagógico (MPIEE)</span>
+                    <h2>Modelo Pedagógico Integrador con Enfoque Emergente</h2>
+                    <p>
+                        Concibe la educación como un proceso humanista, dinámico, flexible e inclusivo, donde el estudiante 
+                        es reconocido como un ser pensante, sensible y transformador, centro del proceso formativo. Articula 
+                        los aportes del constructivismo (Piaget, Bruner, Ausubel), la interacción sociocultural (Vygotsky), 
+                        la pedagogía liberadora (Freire), el humanismo (Rogers), las inteligencias múltiples (Gardner), 
+                        la modificabilidad cognitiva (Feuerstein) y el pensamiento complejo (Edgar Morin).
+                    </p>
+
+                    <div class="grid-tres-columnas" style="margin-top: 2rem;">
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-lightbulb"></i> Saber (Razón)</h4>
+                            <p>Construcción significativa del conocimiento científico, comunicativo, lógico-matemático y tecnológico.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-heart"></i> Sentir (Emoción)</h4>
+                            <p>Autorregulación emocional, empatía, autoestima, ética ciudadana y convivencia pacífica.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-rocket"></i> Hacer (Acción y Reflexión)</h4>
+                            <p>Pregunta problémica, Aprendizaje Basado en Proyectos (ABP), trabajo colaborativo, uso pedagógico de las TIC e impacto comunitario.</p>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top: 2.2rem;">Perfiles de la Comunidad Educativa</h3>
+                    <div class="grid-dos-columnas" style="margin-top: 1rem;">
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-user-graduate"></i> Perfil del Estudiante</h4>
+                            <p>Piensa con la mente, siente con el corazón y actúa con compromiso. Es crítico, autónomo, solidario, emocionalmente inteligente, competente en el uso ético de las TIC y defensor del medio ambiente.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-chalkboard-user"></i> Perfil del Docente</h4>
+                            <p>Enseña con la mente, el corazón y el ejemplo. Es un líder pedagógico ético, investigador, mediador del aprendizaje significativo, promotor de la inclusión (DUA/PIAR) e innovador en el aula.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- PANEL 3: RESEÑA HISTÓRICA (1942 - ACTUALIDAD) -->
+            <div class="panel-pei" id="panel-historia">
+                <article class="tarjeta-pei borde-dorado">
+                    <span class="badge-nivel">Trayectoria Institucional</span>
+                    <h2>Reseña Histórica (Desde 1942)</h2>
+                    <p>Más de ocho décadas acompañando el desarrollo educativo y social de Cartagena de Indias:</p>
+
+                    <div class="linea-tiempo">
+                        <div class="hito-historia">
+                            <span class="anio-hito">1942</span>
+                            <div>
+                                <h4>Origen como Escuela Ciudad de Tunja</h4>
+                                <p>Inicia labores educativas en inmuebles arrendados en Cartagena, formando generaciones de niños y niñas con compromiso comunitario.</p>
+                            </div>
+                        </div>
+                        <div class="hito-historia">
+                            <span class="anio-hito">1973 - 1982</span>
+                            <div>
+                                <h4>Sede Propia y Expansión Inicial</h4>
+                                <p>La colonia siria en Cartagena dona el predio campestre en Camino del Medio 39-266 (1973). Se construyen bloques de aulas, salón de actos (1981), inicia el nivel Preescolar y nacen las Aulas Remediales (1982).</p>
+                            </div>
+                        </div>
+                        <div class="hito-historia">
+                            <span class="anio-hito">1996 - 2002</span>
+                            <div>
+                                <h4>Transformación en Institución Educativa</h4>
+                                <p>Abre la Básica Secundaria (1996) y el Aula de Apoyo Especializada. En 2001 se integra la jornada nocturna y en 2002 (Resoluciones 0864 y 0938) se consolida la <strong>Institución Educativa Ciudad de Tunja</strong> graduando su primera promoción de bachilleres.</p>
+                            </div>
+                        </div>
+                        <div class="hito-historia">
+                            <span class="anio-hito">2005 - 2015</span>
+                            <div>
+                                <h4>Modernización TIC, Alianzas y Reconocimiento</h4>
+                                <p>Dotación tecnológica con Computadores para Educar, conectividad Compartel, convenios con Universidad Tecnológica de Bolívar, Fundación Batuta, San Buenaventura y Cementos Argos. En 2014 ocupa el 3° puesto oficial en Bolívar en pruebas Saber 11 según revista Dinero.</p>
+                            </div>
+                        </div>
+                        <div class="hito-historia">
+                            <span class="anio-hito">Actualidad</span>
+                            <div>
+                                <h4>Consolidación del Modelo Integrador con Enfoque Emergente</h4>
+                                <p>Bajo la rectoría del Lic. Armando Miguel Anaya Bojato, la institución articula sus sedes Principal y Escilda Medina Pacheco hacia la innovación pedagógica, la inclusión y la proyección 2028.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- PANEL 4: IDENTIFICACIÓN INSTITUCIONAL, SEDES Y TALENTO HUMANO -->
+            <div class="panel-pei" id="panel-sedes">
+                <div class="grid-dos-columnas">
+                    <article class="tarjeta-pei borde-azul">
+                        <h2>Identificación Oficial del Plantel</h2>
+                        <table class="tabla-institucional">
+                            <tbody>
+                                <tr><th>Nombre Oficial</th><td>Institución Educativa Ciudad de Tunja</td></tr>
+                                <tr><th>NIT</th><td>806-012-816-9</td></tr>
+                                <tr><th>Código DANE</th><td>113001012788</td></tr>
+                                <tr><th>Código ICFES</th><td>Diurna: B | Nocturna: D</td></tr>
+                                <tr><th>Calendario y Naturaleza</th><td>Calendario A — Oficial</td></tr>
+                                <tr><th>Modalidad</th><td>Bachillerato Académico y/o Técnico</td></tr>
+                                <tr><th>Ubicación</th><td>Barrio María Auxiliadora, sector Camino del Medio 39-266 (Localidad N° 2 De la Virgen y Turística)</td></tr>
+                                <tr><th>Teléfono</th><td>(605) 674 5954</td></tr>
+                                <tr><th>Rector</th><td>Armando Miguel Anaya Bojato</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <article class="tarjeta-pei borde-dorado">
+                            <span class="badge-nivel">Sede 1 — Principal</span>
+                            <h3>Sede Ciudad de Tunja</h3>
+                            <p>Ubicada en el sector Camino del Medio 39-266. Atiende Básica Secundaria, Media Académica/Técnica y Jornada Nocturna (CLEI), con aulas climatizadas, sala de informática, laboratorio, biblioteca y cancha múltiple.</p>
+                        </article>
+
+                        <article class="tarjeta-pei borde-azul">
+                            <span class="badge-nivel">Sede 2 — Anexa</span>
+                            <h3>Sede Escilda Medina Pacheco</h3>
+                            <p>Atiende los niveles de Educación Preescolar (Transición) y Básica Primaria (1° a 5°), contando con servicio de Restaurante Escolar (PAE / ICBF) y acompañamiento pedagógico inclusivo.</p>
+                        </article>
+
+                        <article class="tarjeta-pei borde-dorado">
+                            <h3>Planta de Talento Humano</h3>
+                            <p>Equipo conformado por <strong>1 Rector, 3 Coordinadores</strong>, 8 docentes de Preescolar, 22 docentes de Básica Primaria, 21 docentes de Secundaria y Media, 4 docentes de apoyo pedagógico, 8 docentes en jornada nocturna (CLEI) y equipo administrativo y operativo.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL 5: GOBIERNO ESCOLAR Y CARTA ORGÁNICA -->
+            <div class="panel-pei" id="panel-gobierno">
+                <article class="tarjeta-pei borde-azul">
+                    <span class="badge-nivel">Componente Administrativo · Ley 115 y Decreto 1860</span>
+                    <h2>Gobierno Escolar y Estructura Orgánica</h2>
+                    <p>Garantizamos la democracia participativa, la transparencia y la corresponsabilidad de toda la comunidad educativa:</p>
+
+                    <div class="grid-tres-columnas" style="margin-top: 1.8rem;">
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-user-tie"></i> Rectoría</h4>
+                            <p>Máxima autoridad académica y administrativa. Representa legalmente la institución, preside los consejos y lidera la ejecución del PEI y el PMI.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-users-rectangle"></i> Consejo Directivo</h4>
+                            <p>Máxima instancia de participación comunitaria. Aprueba el PEI, el Manual de Convivencia, el Plan de Estudios y el presupuesto del Fondo de Servicios Educativos.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-book-bookmark"></i> Consejo Académico</h4>
+                            <p>Órgano asesor pedagógico integrado por directivos y jefes de área. Orienta el currículo, el SIEE y las Comisiones de Evaluación y Promoción.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-user-check"></i> Personero y Contralor</h4>
+                            <p>Estudiantes elegidos democráticamente para promover los derechos y deberes estudiantiles y ejercer veeduría transparente sobre los recursos.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-people-roof"></i> Consejo de Padres</h4>
+                            <p>Órgano de participación de acudientes que fortalece la alianza familia-escuela y apoya las iniciativas pedagógicas y de bienestar.</p>
+                        </div>
+                        <div class="caja-dimension">
+                            <h4><i class="fa-solid fa-hand-holding-heart"></i> Comité de Convivencia</h4>
+                            <p>Responsable de liderar la Ruta de Atención Integral (Ley 1620 de 2013) en sus componentes de promoción, prevención, atención y seguimiento.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor grid-footer">
+            <div class="footer-col">
+                <div class="footer-marca">
+                    <img src="img/escudo.jpeg" alt="Escudo I.E. Ciudad de Tunja">
+                    <div>
+                        <h4>I.E. Ciudad de Tunja</h4>
+                        <span>NIT: 806-012-816-9 | DANE: 113001012788</span>
+                    </div>
+                </div>
+                <p>Institución oficial de Calendario A en la Localidad N° 2 De la Virgen y Turística. Lema: <strong>Ciencia, Fraternidad y Saber</strong>.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Institucionales</h4>
+                <ul class="footer-lista">
+                    <li><a href="nuestra-escuela.html#horizonte"><i class="fa-solid fa-angle-right"></i> Proyecto Educativo (PEI)</a></li>
+                    <li><a href="nuestra-escuela.html#gobierno"><i class="fa-solid fa-angle-right"></i> Gobierno Escolar</a></li>
+                    <li><a href="oferta-academica.html#siee"><i class="fa-solid fa-angle-right"></i> Sistema de Evaluación (SIEE)</a></li>
+                    <li><a href="admisiones.html"><i class="fa-solid fa-angle-right"></i> Proceso de Matrículas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Nuestras Sedes</h4>
+                <ul class="footer-lista-info">
+                    <li><i class="fa-solid fa-school"></i> <strong>Sede Principal:</strong> Barrio María Auxiliadora, Camino del Medio 39-266</li>
+                    <li><i class="fa-solid fa-children"></i> <strong>Sede Escilda Medina Pacheco:</strong> Preescolar y Básica Primaria</li>
+                    <li><i class="fa-regular fa-clock"></i> <strong>Jornadas:</strong> Diurna (Mañana / Tarde) y Nocturna</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto y Atención</h4>
+                <ul class="footer-lista-info">
+                    <li><i class="fa-solid fa-user-tie"></i> <strong>Rector:</strong> Armando Miguel Anaya Bojato</li>
+                    <li><i class="fa-solid fa-phone"></i> Teléfono: (605) 674 5954</li>
+                    <li><i class="fa-solid fa-envelope"></i> contacto@ieciudaddetunja.edu.co</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-inferior">
+            <div class="contenedor">
+                <p>&copy; 2026 Institución Educativa Ciudad de Tunja - Cartagena de Indias, Bolívar. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/portal.js"></script>
+</body>
+</html>

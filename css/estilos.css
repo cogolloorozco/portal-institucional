@@ -1,0 +1,1008 @@
+ /* 1. VARIABLES CON LOS COLORES OFICIALES (Ciudad de Tunja / Cartagena) */
+:root {
+    --color-primario: #006eb6;       /* Azul Rey del Escudo */
+    --color-primario-oscuro: #003e68;/* Azul Oscuro para contraste y barra superior */
+    --color-secundario: #ffd500;     /* Amarillo / Dorado de la Corona y Cinta */
+    --color-secundario-hover: #e5bf00;/* Dorado más fuerte para efectos */
+    --color-texto-oscuro: #10151f;   /* Azul casi negro para textos en el dorado */
+    --color-fondo: #f8fafc;
+    --color-texto: #1e293b;
+    --color-texto-suave: #64748b;
+    --color-blanco: #ffffff;
+    --sombra-suave: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 2. REINICIO BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 3. BARRA SUPERIOR (TOP BAR) */
+.barra-superior {
+    background-color: var(--color-primario-oscuro);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+    padding: 10px 0;
+    border-bottom: 2px solid var(--color-secundario); /* Borde dorado heráldico */
+}
+
+.barra-superior-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contacto-rapido span {
+    margin-right: 20px;
+}
+
+.contacto-rapido i, .enlaces-rapidos i {
+    color: var(--color-secundario);
+    margin-right: 5px;
+}
+
+.enlaces-rapidos a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    margin-left: 18px;
+    transition: color 0.2s;
+}
+
+.enlaces-rapidos a:hover {
+    color: var(--color-secundario);
+}
+
+/* 4. ENCABEZADO PRINCIPAL (HEADER) */
+.encabezado {
+    background-color: var(--color-blanco);
+    box-shadow: var(--sombra-suave);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.barra-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.logo-escudo {
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-escudo img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.marca-textos {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-titulo {
+    font-size: 1.25rem;
+    font-weight: 850;
+    color: var(--color-primario);
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+
+.logo-subtitulo {
+    font-size: 0.8rem;
+    color: var(--color-texto-suave);
+    font-weight: 600;
+}
+
+/* 5. MENÚS DE NAVEGACIÓN */
+.lista-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 6px;
+}
+
+.lista-menu > li {
+    position: relative;
+}
+
+.lista-menu > li > a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 650;
+    font-size: 0.95rem;
+    padding: 12px 14px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.lista-menu > li > a:hover,
+.lista-menu > li > a.activo {
+    color: var(--color-primario);
+    background-color: #f1f5f9;
+}
+
+.flecha {
+    font-size: 0.7rem;
+    transition: transform 0.25s ease;
+}
+
+.tiene-submenu:hover .flecha {
+    transform: rotate(180deg);
+}
+
+/* Submenú Dropdown */
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 250px;
+    background-color: var(--color-blanco);
+    list-style: none;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-top: 3px solid var(--color-primario);
+    padding: 8px 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    z-index: 1001;
+}
+
+.tiene-submenu:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--color-texto);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.submenu li a:hover {
+    background-color: #f1f5f9;
+    color: var(--color-primario);
+    padding-left: 25px;
+}
+
+/* Botón Destacado del Aula Virtual (Azul con borde/detalles dorados) */
+.boton-plataforma {
+    background-color: var(--color-primario) !important;
+    color: var(--color-blanco) !important;
+    padding: 11px 22px !important;
+    border-radius: 8px;
+    margin-left: 10px;
+    box-shadow: 0 4px 12px rgba(0, 110, 182, 0.2);
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.boton-plataforma:hover {
+    background-color: var(--color-primario-oscuro) !important;
+    transform: translateY(-2px);
+    border-color: var(--color-secundario);
+}
+
+.boton-movil {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.65rem;
+    color: var(--color-primario);
+    cursor: pointer;
+}
+
+/* 6. SECCIÓN BIENVENIDA (HERO) */
+.hero {
+    background: linear-gradient(135deg, var(--color-primario-oscuro) 0%, var(--color-primario) 100%);
+    color: var(--color-blanco);
+    padding: 120px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Patrón sutil para darle textura y modernidad */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 15% 50%, rgba(255, 213, 0, 0.08) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.hero-contenido {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.etiqueta i {
+    color: var(--color-secundario);
+}
+
+.hero h1 {
+    font-size: 3.1rem;
+    line-height: 1.15;
+    margin-bottom: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.hero p {
+    font-size: 1.20rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+/* Botones de Acción (El de Admisiones ahora es Dorado/Amarillo para captar atención) */
+.hero-botones {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.boton-primario, .boton-secundario {
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.boton-primario {
+    background-color: var(--color-secundario);
+    color: var(--color-texto-oscuro);
+    box-shadow: 0 4px 15px rgba(255, 213, 0, 0.3);
+}
+
+.boton-primario:hover {
+    background-color: var(--color-secundario-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 213, 0, 0.4);
+}
+
+.boton-secundario {
+    border: 2px solid var(--color-blanco);
+    color: var(--color-blanco);
+}
+
+.boton-secundario:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+/* 7. PIE DE PÁGINA INSTITUCIONAL (FOOTER) */
+.pie-pagina {
+    background-color: #0b192c;
+    color: #cbd5e1;
+    padding-top: 65px;
+    margin-top: 60px;
+    font-size: 0.92rem;
+    border-top: 5px solid var(--color-secundario);
+}
+
+.grid-footer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 36px;
+    padding-bottom: 45px;
+}
+
+.footer-marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.footer-marca img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background-color: var(--color-blanco);
+    padding: 4px;
+    border-radius: 8px;
+}
+
+.footer-marca h4 {
+    color: var(--color-blanco);
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.footer-marca span {
+    color: var(--color-secundario);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.footer-col > p {
+    color: #94a3b8;
+    line-height: 1.65;
+}
+
+.footer-col > h4 {
+    color: var(--color-blanco);
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.footer-col > h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36px;
+    height: 3px;
+    background-color: var(--color-secundario);
+}
+
+.footer-lista, .footer-lista-info {
+    list-style: none;
+}
+
+.footer-lista li, .footer-lista-info li {
+    margin-bottom: 11px;
+}
+
+.footer-lista a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s, padding-left 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-lista a:hover {
+    color: var(--color-secundario);
+    padding-left: 5px;
+}
+
+.footer-lista a i, .footer-lista-info i {
+    color: var(--color-secundario);
+    margin-right: 6px;
+}
+
+.footer-inferior {
+    background-color: #060f1c;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.85rem;
+    color: #94a3b8;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 8. DISEÑO RESPONSIVO (MÓVILES) */
+@media (max-width: 992px) {
+    .barra-superior {
+        display: none;
+    }
+
+    .barra-navegacion {
+        height: 80px;
+    }
+
+    .boton-movil {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-blanco);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        padding: 20px;
+        border-top: 3px solid var(--color-primario);
+    }
+
+    .menu.abierto {
+        display: block;
+    }
+
+    .lista-menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .lista-menu > li > a {
+        padding: 10px 14px;
+    }
+
+    .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border-top: none;
+        border-left: 3px solid var(--color-primario);
+        margin-left: 15px;
+        background-color: #f8fafc;
+        padding: 4px 0;
+    }
+
+    .boton-plataforma {
+        margin-left: 0;
+        margin-top: 10px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+}
+/* 9. SECCIONES DE CONTENIDO Y CUADRÍCULAS (CSS GRID) */
+
+/* Tarjetas flotantes sobre el borde inferior del Hero */
+.pilares-seccion {
+    margin-top: -55px;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 40px;
+}
+
+.grid-pilares {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.tarjeta-pilar {
+    background-color: var(--color-blanco);
+    padding: 32px 28px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border-bottom: 4px solid var(--color-secundario);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-pilar:hover {
+    transform: translateY(-6px);
+}
+
+.icono-pilar {
+    width: 54px;
+    height: 54px;
+    background-color: rgba(0, 110, 182, 0.1);
+    color: var(--color-primario);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+.tarjeta-pilar h3 {
+    color: var(--color-primario-oscuro);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.tarjeta-pilar p {
+    color: var(--color-texto-suave);
+    font-size: 0.95rem;
+}
+
+/* Encabezados reutilizables de sección */
+.seccion-clara {
+    padding: 80px 0;
+    background-color: var(--color-blanco);
+}
+
+.seccion-gris {
+    padding: 80px 0;
+    background-color: var(--color-fondo);
+}
+
+.encabezado-seccion {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+}
+
+.subtitulo-seccion {
+    display: inline-block;
+    color: var(--color-primario);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.encabezado-seccion h2 {
+    font-size: 2.2rem;
+    color: var(--color-primario-oscuro);
+    margin-bottom: 12px;
+}
+
+.encabezado-seccion p {
+    color: var(--color-texto-suave);
+    font-size: 1.05rem;
+}
+
+/* Cuadrícula general de 3 columnas (se adapta sola a celulares) */
+.grid-tres-columnas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 28px;
+}
+
+/* Tarjetas de Oferta Académica */
+.tarjeta-academica {
+    background-color: var(--color-blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-academica:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.franja-superior {
+    height: 6px;
+    width: 100%;
+}
+
+.franja-superior.azul { background-color: var(--color-primario); }
+.franja-superior.dorado { background-color: var(--color-secundario); }
+.franja-superior.azul-oscuro { background-color: var(--color-primario-oscuro); }
+
+.tarjeta-cuerpo {
+    padding: 28px;
+}
+
+.badge-nivel {
+    display: inline-block;
+    background-color: #f1f5f9;
+    color: var(--color-primario);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.tarjeta-cuerpo h3 {
+    font-size: 1.3rem;
+    color: var(--color-texto);
+    margin-bottom: 12px;
+}
+
+.tarjeta-cuerpo p {
+    color: var(--color-texto-suave);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas de Noticias */
+.tarjeta-noticia {
+    background-color: var(--color-blanco);
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-noticia:hover {
+    transform: translateY(-5px);
+}
+
+.noticia-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 0.85rem;
+}
+
+.fecha-noticia {
+    color: var(--color-texto-suave);
+}
+
+.categoria-noticia {
+    background-color: rgba(255, 213, 0, 0.25);
+    color: var(--color-primario-oscuro);
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 6px;
+}
+
+.tarjeta-noticia h3 {
+    font-size: 1.2rem;
+    color: var(--color-primario-oscuro);
+    margin-bottom: 12px;
+    line-height: 1.35;
+}
+
+.tarjeta-noticia p {
+    color: var(--color-texto-suave);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.enlace-tarjeta {
+    text-decoration: none;
+    color: var(--color-primario);
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s ease;
+}
+
+.enlace-tarjeta:hover {
+    gap: 10px;
+    color: var(--color-primario-oscuro);
+}
+
+
+
+
+/* =========================================================
+   COMPLEMENTO LECCIÓN 5: PÁGINAS INTERNAS, TABLAS Y FORMULARIOS
+   ========================================================= */
+.banner-interno {
+    background: linear-gradient(135deg, #003366 0%, #0055a5 100%);
+    color: #ffffff;
+    padding: 3.5rem 0;
+    border-bottom: 5px solid #f4c430;
+}
+
+.ruta-miga {
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+    color: #dbeafe;
+}
+
+.ruta-miga a {
+    color: #f4c430;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.banner-interno h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.franja-datos {
+    background: #003366;
+    color: #ffffff;
+    padding: 2.5rem 0;
+    border-top: 4px solid #f4c430;
+    border-bottom: 4px solid #f4c430;
+}
+
+.grid-cuatro-columnas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.5rem;
+}
+
+.dato-item {
+    text-align: center;
+    padding: 0.8rem;
+}
+
+.dato-numero {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #f4c430;
+}
+
+.dato-texto {
+    font-size: 0.95rem;
+    color: #e2e8f0;
+}
+
+.barra-pestanas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 1rem;
+}
+
+.btn-pestana {
+    background: #f1f5f9;
+    color: #1e293b;
+    border: none;
+    padding: 0.8rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.25s ease;
+}
+
+.btn-pestana:hover {
+    background: #e2e8f0;
+}
+
+.btn-pestana.activo {
+    background: #003366;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.25);
+}
+
+.panel-pei {
+    display: none;
+    animation: fadeInPanel 0.3s ease;
+}
+
+.panel-pei.activo {
+    display: block;
+}
+
+@keyframes fadeInPanel {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.grid-dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.8rem;
+}
+
+.tarjeta-pei {
+    background: #ffffff;
+    padding: 2.1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    line-height: 1.75;
+}
+
+.tarjeta-pei h2, .tarjeta-pei h3 {
+    color: #003366;
+    margin-bottom: 0.85rem;
+}
+
+.icono-pei {
+    font-size: 2rem;
+    color: #003366;
+    margin-bottom: 0.7rem;
+}
+
+.borde-azul {
+    border-top: 5px solid #003366;
+}
+
+.borde-dorado {
+    border-top: 5px solid #f4c430;
+}
+
+.etiquetas-valores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.8rem;
+}
+
+.chip-valor {
+    background: #eff6ff;
+    color: #003366;
+    border: 1px solid #bfdbfe;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.caja-dimension {
+    background: #f8fafc;
+    padding: 1.35rem;
+    border-radius: 10px;
+    border-left: 4px solid #f4c430;
+}
+
+.caja-dimension h4 {
+    color: #003366;
+    margin-bottom: 0.45rem;
+}
+
+.lista-gobierno {
+    margin-top: 0.9rem;
+    padding-left: 1.25rem;
+}
+
+.lista-gobierno li {
+    margin-bottom: 0.75rem;
+    line-height: 1.65;
+}
+
+/* Línea de tiempo Reseña Histórica */
+.linea-tiempo {
+    margin-top: 1.5rem;
+    border-left: 3px solid #003366;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hito-historia {
+    position: relative;
+}
+
+.anio-hito {
+    display: inline-block;
+    background: #f4c430;
+    color: #003366;
+    font-weight: 800;
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+}
+
+.hito-historia h4 {
+    color: #003366;
+    margin-bottom: 0.3rem;
+}
+
+/* Tablas Institucionales */
+.tabla-responsive {
+    overflow-x: auto;
+    margin-top: 1.2rem;
+}
+
+.tabla-institucional {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.8rem;
+    font-size: 0.93rem;
+}
+
+.tabla-institucional th, .tabla-institucional td {
+    padding: 0.75rem 0.9rem;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.tabla-institucional thead th {
+    background: #003366;
+    color: #ffffff;
+}
+
+.tabla-centrada th, .tabla-centrada td {
+    text-align: center;
+}
+
+.tabla-centrada td:first-child {
+    text-align: left;
+    font-weight: 500;
+}
+
+.fila-total {
+    background: #fef9c3;
+    color: #003366;
+}
+
+/* Formularios Admisiones */
+.formulario-institucional {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.campo-form label {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.92rem;
+}
+
+.campo-form input, .campo-form select {
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.campo-form input:focus, .campo-form select:focus {
+    outline: none;
+    border-color: #003366;
+    box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.12);
+}
+
+.alerta-exito {
+    margin-top: 1.2rem;
+    background: #ecfdf5;
+    border: 1px solid #10b981;
+    border-left: 5px solid #059669;
+    color: #065f46;
+    padding: 1.1rem;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+    .tiene-submenu.submenu-abierto .submenu {
+        display: block;
+        position: static;
+        box-shadow: none;
+        padding-left: 1rem;
+    }
+}

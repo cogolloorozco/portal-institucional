@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institución Educativa Ciudad de Tunja | Cartagena</title>
+    <!-- Librería de íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- NIVEL 1: BARRA SUPERIOR (TOP BAR) -->
+    <div class="barra-superior">
+        <div class="contenedor barra-superior-contenido">
+            <div class="contacto-rapido">
+                <span><i class="fa-solid fa-location-dot"></i> Barrio María Auxiliadora, Camino del Medio 39-266 | Cartagena</span>
+                <span><i class="fa-solid fa-envelope"></i> contacto@ieciudaddetunja.edu.co</span>
+            </div>
+            <div class="enlaces-rapidos">
+                <a href="admisiones.html#calendario"><i class="fa-regular fa-calendar"></i> Calendario</a>
+                <a href="admisiones.html"><i class="fa-solid fa-user-plus"></i> Admisiones 2027</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="encabezado">
+        <div class="contenedor barra-navegacion">
+            <!-- Escudo y Nombre Oficial -->
+            <a href="index.html" class="marca">
+                <div class="logo-escudo">
+                    <img src="img/escudo.jpeg" alt="Escudo I.E. Ciudad de Tunja">
+                </div>
+                <div class="marca-textos">
+                    <span class="logo-titulo">I.E. CIUDAD DE TUNJA</span>
+                    <span class="logo-subtitulo">Cartagena de Indias | DANE: 113001012788</span>
+                </div>
+            </a>
+
+            <!-- Botón menú móvil (para celulares) -->
+            <button class="boton-movil" id="btn-menu" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <!-- Menús de Navegación -->
+            <nav class="menu" id="menu-principal">
+                <ul class="lista-menu">
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    
+                    <li class="tiene-submenu">
+                        <a href="nuestra-escuela.html">Nuestra Escuela <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="nuestra-escuela.html#horizonte">Misión, Visión y Lema</a></li>
+                            <li><a href="nuestra-escuela.html#modelo">Modelo Pedagógico (MPIEE)</a></li>
+                            <li><a href="nuestra-escuela.html#historia">Reseña Histórica (Desde 1942)</a></li>
+                            <li><a href="nuestra-escuela.html#sedes">Nuestras Sedes y Planta</a></li>
+                            <li><a href="nuestra-escuela.html#gobierno">Gobierno Escolar y Carta Orgánica</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="tiene-submenu">
+                        <a href="oferta-academica.html">Oferta Académica <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="oferta-academica.html#preescolar">Transición / Preescolar</a></li>
+                            <li><a href="oferta-academica.html#primaria">Básica Primaria</a></li>
+                            <li><a href="oferta-academica.html#secundaria">Básica Secundaria y Media</a></li>
+                            <li><a href="oferta-academica.html#nocturna">Educación de Adultos (CLEI)</a></li>
+                            <li><a href="oferta-academica.html#siee">Sistema de Evaluación (SIEE)</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="tiene-submenu">
+                        <a href="comunidad.html">Comunidad <i class="fa-solid fa-chevron-down flecha"></i></a>
+                        <ul class="submenu">
+                            <li><a href="comunidad.html#proyectos">Proyectos Transversales</a></li>
+                            <li><a href="comunidad.html#bienestar">Bienestar, PAE y Psicorientación</a></li>
+                            <li><a href="comunidad.html#padres">Escuela y Consejo de Padres</a></li>
+                            <li><a href="comunidad.html#convivencia">Ruta de Convivencia (Ley 1620)</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="admisiones.html">Admisiones</a></li>
+                    
+                    <li>
+                        <a href="https://classroom.google.com" target="_blank" rel="noopener" class="boton-plataforma">
+                            <i class="fa-solid fa-laptop-code"></i> Aula Virtual
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL (HERO) Y CONTENIDO DE PORTADA -->
+    <main id="inicio">
+        <section class="hero">
+            <div class="contenedor hero-contenido">
+                <span class="etiqueta"><i class="fa-solid fa-graduation-cap"></i> Ciencia, Fraternidad y Saber</span>
+                <h1>Institución Educativa Ciudad de Tunja</h1>
+                <p>Formando seres humanos íntegros, autónomos y resilientes en Cartagena de Indias desde 1942 bajo nuestro Modelo Pedagógico Integrador con Enfoque Emergente.</p>
+                <div class="hero-botones">
+                    <a href="admisiones.html" class="boton-primario"><i class="fa-solid fa-user-check"></i> Admisiones y Matrículas</a>
+                    <a href="nuestra-escuela.html#horizonte" class="boton-secundario"><i class="fa-solid fa-compass"></i> Horizonte Institucional (PEI)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 1: TARJETAS DESTACADAS (FLOTANTES SOBRE EL BANNER) -->
+        <section class="pilares-seccion">
+            <div class="contenedor grid-pilares">
+                <article class="tarjeta-pilar">
+                    <div class="icono-pilar"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Modelo Pedagógico Integrador</h3>
+                    <p>Enfoque Emergente que articula razón, emoción, acción y reflexión (saber, sentir y hacer) para transformar la realidad.</p>
+                    <a href="nuestra-escuela.html#modelo" class="enlace-tarjeta" style="margin-top:0.8rem;display:inline-block;">Explorar modelo <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="tarjeta-pilar">
+                    <div class="icono-pilar"><i class="fa-solid fa-laptop-file"></i></div>
+                    <h3>Media Técnica y TIC</h3>
+                    <p>Articulación con el SENA para doble titulación, apropiación tecnológica y preparación para la educación superior y el trabajo.</p>
+                    <a href="oferta-academica.html#secundaria" class="enlace-tarjeta" style="margin-top:0.8rem;display:inline-block;">Ver modalidades <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="tarjeta-pilar">
+                    <div class="icono-pilar"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Inclusión y Convivencia</h3>
+                    <p>Implementación del Diseño Universal para el Aprendizaje (DUA), PIAR y cultura de paz en nuestras sedes educativas.</p>
+                    <a href="comunidad.html#convivencia" class="enlace-tarjeta" style="margin-top:0.8rem;display:inline-block;">Conocer programas <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- BLOQUE 2: OFERTA ACADÉMICA -->
+        <section id="oferta" class="seccion-clara">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo-seccion">Niveles y Ciclos de Formación</span>
+                    <h2>Nuestra Oferta Académica</h2>
+                    <p>Servicio educativo oficial en jornadas Diurna (Mañana y Tarde) y Nocturna (Ciclos CLEI I a VI).</p>
+                </div>
+
+                <div class="grid-tres-columnas">
+                    <div class="tarjeta-academica">
+                        <div class="franja-superior azul"></div>
+                        <div class="tarjeta-cuerpo">
+                            <span class="badge-nivel">Primera Infancia · Decreto 1411</span>
+                            <h3>Educación Preescolar</h3>
+                            <p>Desarrollo integral en las dimensiones corporal, comunicativa, cognitiva, estética, ética y socioafectiva a través del juego y el arte.</p>
+                            <a href="oferta-academica.html#preescolar" class="enlace-tarjeta">Ver plan de dimensiones <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-academica">
+                        <div class="franja-superior dorado"></div>
+                        <div class="tarjeta-cuerpo">
+                            <span class="badge-nivel">Grados 1° a 5° · Sede Escilda Medina</span>
+                            <h3>Básica Primaria</h3>
+                            <p>Fortalecimiento de competencias comunicativas, pensamiento lógico-matemático, ciencias y valores ciudadanos con atención inclusiva.</p>
+                            <a href="oferta-academica.html#primaria" class="enlace-tarjeta">Ver intensidad horaria <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-academica">
+                        <div class="franja-superior azul-oscuro"></div>
+                        <div class="tarjeta-cuerpo">
+                            <span class="badge-nivel">Grados 6° a 11° y Nocturna (CLEI)</span>
+                            <h3>Secundaria, Media y Adultos</h3>
+                            <p>Bachillerato Académico y Media Técnica articulada con el SENA (7:00 a.m. - 12:00 m.) y validación por ciclos para jóvenes y adultos.</p>
+                            <a href="oferta-academica.html#secundaria" class="enlace-tarjeta">Explorar programas <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 3: DATOS INSTITUCIONALES RÁPIDOS -->
+        <section class="franja-datos">
+            <div class="contenedor grid-cuatro-columnas">
+                <div class="dato-item">
+                    <span class="dato-numero">1942</span>
+                    <span class="dato-texto">Año de Fundación en Cartagena</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-numero">2</span>
+                    <span class="dato-texto">Sedes: Principal y Escilda Medina</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-numero">3,0 - 10,0</span>
+                    <span class="dato-texto">Escala Valorativa SIEE (Mín. 6,0)</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-numero">2028</span>
+                    <span class="dato-texto">Visión de Liderazgo e Innovación</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE 4: NOTICIAS Y CIRCULARES -->
+        <section id="noticias" class="seccion-gris">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo-seccion">Actualidad Escolar</span>
+                    <h2>Gestión Institucional y Proyectos</h2>
+                    <p>Conoce los procesos vigentes de matrícula, proyectos transversales y proyección comunitaria.</p>
+                </div>
+
+                <div class="grid-tres-columnas">
+                    <article class="tarjeta-noticia">
+                        <div class="noticia-cabecera">
+                            <span class="fecha-noticia"><i class="fa-regular fa-calendar"></i> Vigencia 2026 - 2027</span>
+                            <span class="categoria-noticia">SIMAT / Matrículas</span>
+                        </div>
+                        <h3>Proceso de Matrículas, Prematrícula y Traslados</h3>
+                        <p>Consulta los formatos de reserva de cupo para estudiantes antiguos e inscripción de estudiantes nuevos en ambas sedes.</p>
+                        <a href="admisiones.html" class="enlace-tarjeta">Ir a Admisiones <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="tarjeta-noticia">
+                        <div class="noticia-cabecera">
+                            <span class="fecha-noticia"><i class="fa-solid fa-hands-helping"></i> Servicio Social</span>
+                            <span class="categoria-noticia">Comunidad</span>
+                        </div>
+                        <h3>Proyecto: “Servir le da Sentido a mi Vida”</h3>
+                        <p>Nuestros estudiantes de educación media lideran monitorías académicas, alfabetización comunitaria y campañas ecológicas PRAE.</p>
+                        <a href="comunidad.html#proyectos" class="enlace-tarjeta">Conocer proyectos <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="tarjeta-noticia">
+                        <div class="noticia-cabecera">
+                            <span class="fecha-noticia"><i class="fa-solid fa-scale-balanced"></i> Normatividad</span>
+                            <span class="categoria-noticia">SIEE y Convivencia</span>
+                        </div>
+                        <h3>Sistema Institucional de Evaluación (SIEE)</h3>
+                        <p>Revisa los tres períodos académicos (30% - 30% - 40%), criterios de promoción, escalas de desempeño y ruta de reclamaciones.</p>
+                        <a href="oferta-academica.html#siee" class="enlace-tarjeta">Consultar SIEE <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!-- PIE DE PÁGINA INSTITUCIONAL -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor grid-footer">
+            <!-- Columna 1: Identidad -->
+            <div class="footer-col">
+                <div class="footer-marca">
+                    <img src="img/escudo.jpeg" alt="Escudo I.E. Ciudad de Tunja">
+                    <div>
+                        <h4>I.E. Ciudad de Tunja</h4>
+                        <span>NIT: 806-012-816-9 | DANE: 113001012788</span>
+                    </div>
+                </div>
+                <p>Institución oficial de Calendario A en la Localidad N° 2 De la Virgen y Turística. Lema: <strong>Ciencia, Fraternidad y Saber</strong>.</p>
+            </div>
+
+            <!-- Columna 2: Enlaces de Interés -->
+            <div class="footer-col">
+                <h4>Enlaces Institucionales</h4>
+                <ul class="footer-lista">
+                    <li><a href="nuestra-escuela.html#horizonte"><i class="fa-solid fa-angle-right"></i> Proyecto Educativo (PEI)</a></li>
+                    <li><a href="nuestra-escuela.html#gobierno"><i class="fa-solid fa-angle-right"></i> Gobierno Escolar</a></li>
+                    <li><a href="oferta-academica.html#siee"><i class="fa-solid fa-angle-right"></i> Sistema de Evaluación (SIEE)</a></li>
+                    <li><a href="admisiones.html"><i class="fa-solid fa-angle-right"></i> Proceso de Matrículas</a></li>
+                    <li><a href="https://classroom.google.com" target="_blank" rel="noopener"><i class="fa-solid fa-angle-right"></i> Aula Virtual y Recursos</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Sedes y Jornadas -->
+            <div class="footer-col">
+                <h4>Nuestras Sedes</h4>
+                <ul class="footer-lista-info">
+                    <li><i class="fa-solid fa-school"></i> <strong>Sede Principal:</strong> Barrio María Auxiliadora, Camino del Medio 39-266</li>
+                    <li><i class="fa-solid fa-children"></i> <strong>Sede Escilda Medina Pacheco:</strong> Preescolar y Básica Primaria</li>
+                    <li><i class="fa-regular fa-clock"></i> <strong>Jornadas:</strong> Diurna (Mañana / Tarde) y Nocturna</li>
+                </ul>
+            </div>
+
+            <!-- Columna 4: Contacto -->
+            <div class="footer-col">
+                <h4>Contacto y Atención</h4>
+                <ul class="footer-lista-info">
+                    <li><i class="fa-solid fa-user-tie"></i> <strong>Rector:</strong> Armando Miguel Anaya Bojato</li>
+                    <li><i class="fa-solid fa-phone"></i> Teléfono: (605) 674 5954</li>
+                    <li><i class="fa-solid fa-envelope"></i> contacto@ieciudaddetunja.edu.co</li>
+                    <li><i class="fa-regular fa-clock"></i> Secretaría: Lun - Vie, 7:00 a.m. - 3:00 p.m.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-inferior">
+            <div class="contenedor">
+                <p>&copy; 2026 Institución Educativa Ciudad de Tunja - Cartagena de Indias, Bolívar. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/portal.js"></script>
+</body>
+</html>
