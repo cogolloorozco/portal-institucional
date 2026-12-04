@@ -135,4 +135,55 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+     // 5. Enlaces centralizados a carpetas de Google Drive (Edita aquí los enlaces cuando crees las carpetas)
+    const ENLACES_DRIVE = {
+        PEI: "https://drive.google.com/",
+        SIEE: "https://drive.google.com/",
+        MANUAL: "https://drive.google.com/",
+        PLANES_AREA: "https://drive.google.com/",
+        PLANES_CLASE: "https://drive.google.com/",
+        FORMATOS_PIAR: "https://drive.google.com/",
+        PMI_POA: "https://drive.google.com/",
+        FINANCIERA: "https://drive.google.com/",
+        CRONOGRAMA: "https://drive.google.com/"
+    };
+
+    document.querySelectorAll('[data-drive-key]').forEach(botonDrive => {
+        const clave = botonDrive.getAttribute('data-drive-key');
+        if (ENLACES_DRIVE[clave]) {
+            botonDrive.href = ENLACES_DRIVE[clave];
+        }
+    });
+
+    // 6. Buscador y filtros en tiempo real del Repositorio Documental
+    const inputBuscador = document.getElementById('buscador-documentos');
+    const botonesFiltro = document.querySelectorAll('.btn-filtro');
+    const tarjetasDocs = document.querySelectorAll('.tarjeta-documento');
+
+    if (inputBuscador && tarjetasDocs.length > 0) {
+        let categoriaActual = 'todos';
+
+        function filtrarDocumentos() {
+            const texto = inputBuscador.value.toLowerCase().trim();
+            tarjetasDocs.forEach(tarjeta => {
+                const contenido = tarjeta.textContent.toLowerCase();
+                const categoriaTarjeta = tarjeta.getAttribute('data-categoria');
+                const coincideTexto = contenido.includes(texto);
+                const coincideCategoria = (categoriaActual === 'todos' || categoriaTarjeta === categoriaActual);
+
+                tarjeta.style.display = (coincideTexto && coincideCategoria) ? 'flex' : 'none';
+            });
+        }
+
+        inputBuscador.addEventListener('input', filtrarDocumentos);
+
+        botonesFiltro.forEach(btn => {
+            btn.addEventListener('click', () => {
+                botonesFiltro.forEach(b => b.classList.remove('activo'));
+                btn.classList.add('activo');
+                categoriaActual = btn.getAttribute('data-categoria');
+                filtrarDocumentos();
+            });
+        });
+    }
 });
